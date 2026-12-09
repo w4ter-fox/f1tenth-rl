@@ -31,3 +31,4 @@ ros2_ws/log/
 !docs/media/
 !docs/media/*.gif
 !docs/media/*.mp4
+videos/
