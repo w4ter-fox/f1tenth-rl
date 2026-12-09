@@ -26,3 +26,8 @@ ros2_ws/log/
 *.mp4
 *.gif
 .DS_Store
+
+# README media (kept small; everything else stays ignored)
+!docs/media/
+!docs/media/*.gif
+!docs/media/*.mp4
